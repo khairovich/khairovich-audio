@@ -1,7 +1,8 @@
 audio/course-a0	106
 audio/course-m1	709
-audio/ex	1799
+audio/ex	20518
 audio/lines	3123
 audio/listening	111
-audio/verbs	673
+audio/verbs	678
 audio/words	25183
+situations	100 situations, 3176 clips
