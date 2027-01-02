@@ -1,6 +1,7 @@
 audio/course-a0	106
 audio/course-m1	709
-audio/ex	20518
+audio/ex	27739
+audio/letters	31
 audio/lines	3123
 audio/listening	111
 audio/verbs	678
